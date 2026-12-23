@@ -1,5 +1,7 @@
 # backendTesis — API del detector de phishing por homografía IDN
 
+[Ficha del proyecto en el portafolio de Miguel Bonilla](https://mangel14.dev/es/proyectos/idn-phishing-detector)
+
 API en FastAPI que recibe una URL, un correo o un archivo `.eml` y devuelve un veredicto
 con su puntaje de riesgo y las razones que lo explican. La usan la extensión de navegador,
 el complemento de Outlook y el dashboard de administración.
